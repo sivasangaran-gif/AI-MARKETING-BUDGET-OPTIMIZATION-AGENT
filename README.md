@@ -1,5 +1,5 @@
 # SUPER WEB & AI Marketing Budget Optimization Agent (`hac2.0`)
-
+WEB URL:   https://super-web-marketing-agent.vercel.app
 Two integrated systems in one workspace:
 1. **AI Marketing Budget Optimization Agent (`code/`)** — deterministic SQLite/CSV budget optimizer with greedy + exact/heuristic bundle solver, evidence status tracking, A/B testing statistics, Pillow/OpenCV creative analysis, independent SQLite audit, and `google-genai` Gemini rationale rewriting with strict dollar-consistency validation.
 2. **SUPER WEB (`backend/` + `frontend/`)** — autonomous multi-LLM AI agent platform built with FastAPI, SQLite, SSE/WebSocket streaming, SSRF-safe web research, REST API connector registry, TF-IDF vector memory, document/CSV intelligence, workflow approval gates, and a colorful Next.js 15 frontend with 12 routes.
