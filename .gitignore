@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local environment overrides
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Frontend build artifacts & deps
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+
+# Runtime databases & uploads
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/uploads/
+data/charts/
+data/agent_workspace/**/*.sqlite
+data/agent_workspace/**/*.sqlite-wal
+data/agent_workspace/**/*.sqlite-shm
+
+# Logs and temporary files
+logs/*.log
+*.tmp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Packaging artifacts (generated on demand)
+code.zip
+chat_transcript.zip

@@ -1,0 +1,16 @@
+[project]
+name = "hackerrank-orchestrate-marketing-optimizer"
+version = "0.1.0"
+description = "Phase 1 scaffold for the HackerRank Orchestrate Marketing Budget Optimization Agent."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["code/tests"]
+python_files = ["test_*.py"]
+addopts = "-v"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100

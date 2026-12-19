@@ -1,0 +1,188 @@
+{
+  "data_origin": "SYNTHETIC",
+  "raw_row_count": 600,
+  "clean_row_count": 592,
+  "missing_values": {
+    "product": 0,
+    "category": 0,
+    "date": 0,
+    "quantity": 1,
+    "price": 1,
+    "region": 1
+  },
+  "duplicate_count": 5,
+  "total_revenue": 1560311.15,
+  "top_5_products": [
+    {
+      "product": "Laptop Pro 15",
+      "revenue": 595852.73
+    },
+    {
+      "product": "Standing Desk",
+      "revenue": 214302.39
+    },
+    {
+      "product": "4K Monitor 27",
+      "revenue": 194783.64
+    },
+    {
+      "product": "Ergonomic Chair",
+      "revenue": 148839.97
+    },
+    {
+      "product": "Smart Watch X",
+      "revenue": 114061.83
+    }
+  ],
+  "regional_performance": {
+    "North": 419320.47,
+    "South": 405698.89,
+    "West": 397124.93,
+    "East": 338166.86
+  },
+  "monthly_revenue_trend": {
+    "2026-01": 126732.49,
+    "2026-02": 126467.98,
+    "2026-03": 173252.41,
+    "2026-04": 86127.94,
+    "2026-05": 159989.45,
+    "2026-06": 288125.58,
+    "2026-07": 62691.99,
+    "2026-08": 103647.21,
+    "2026-09": 141951.22,
+    "2026-10": 101562.43,
+    "2026-11": 144587.35,
+    "2026-12": 45175.1
+  },
+  "outliers": [
+    {
+      "product": "Laptop Pro 15",
+      "region": "North",
+      "date": "2026-06-15",
+      "quantity": 120.0,
+      "price": 1200.0,
+      "revenue": 144000.0
+    },
+    {
+      "product": "Standing Desk",
+      "region": "West",
+      "date": "2026-09-10",
+      "quantity": 95.0,
+      "price": 520.0,
+      "revenue": 49400.0
+    },
+    {
+      "product": "4K Monitor 27",
+      "region": "South",
+      "date": "2026-11-20",
+      "quantity": 110.0,
+      "price": 420.0,
+      "revenue": 46200.0
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "South",
+      "date": "2026-09-15",
+      "quantity": 12.0,
+      "price": 1233.41,
+      "revenue": 14800.92
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "West",
+      "date": "2026-02-16",
+      "quantity": 12.0,
+      "price": 1205.85,
+      "revenue": 14470.2
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "West",
+      "date": "2026-06-12",
+      "quantity": 12.0,
+      "price": 1194.81,
+      "revenue": 14337.72
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "East",
+      "date": "2026-03-23",
+      "quantity": 12.0,
+      "price": 1185.14,
+      "revenue": 14221.68
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "West",
+      "date": "2026-05-25",
+      "quantity": 12.0,
+      "price": 1161.32,
+      "revenue": 13935.84
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "East",
+      "date": "2026-02-17",
+      "quantity": 11.0,
+      "price": 1185.33,
+      "revenue": 13038.63
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "South",
+      "date": "2026-06-25",
+      "quantity": 11.0,
+      "price": 1125.0,
+      "revenue": 12375.0
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "West",
+      "date": "2026-03-15",
+      "quantity": 10.0,
+      "price": 1234.19,
+      "revenue": 12341.9
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "East",
+      "date": "2026-02-25",
+      "quantity": 10.0,
+      "price": 1187.44,
+      "revenue": 11874.4
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "South",
+      "date": "2026-03-13",
+      "quantity": 9.0,
+      "price": 1294.75,
+      "revenue": 11652.75
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "North",
+      "date": "2026-05-28",
+      "quantity": 10.0,
+      "price": 1163.99,
+      "revenue": 11639.9
+    },
+    {
+      "product": "Laptop Pro 15",
+      "region": "East",
+      "date": "2026-03-06",
+      "quantity": 9.0,
+      "price": 1289.35,
+      "revenue": 11604.15
+    }
+  ],
+  "summary_stats": {
+    "mean_revenue": 2635.66,
+    "median_revenue": 1359.9,
+    "std_revenue": 6881.66,
+    "min_revenue": 55.28,
+    "max_revenue": 144000.0,
+    "iqr_upper_bound": 6278.97,
+    "outlier_count": 40
+  }
+}

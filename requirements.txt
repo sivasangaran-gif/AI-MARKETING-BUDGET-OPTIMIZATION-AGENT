@@ -1,0 +1,23 @@
+# Core data & validation (verified installed in .venv on Python 3.11.9)
+pandas>=2.2,<4.0
+numpy>=1.26,<3.0
+pydantic>=2.7,<3.0
+python-dotenv>=1.0,<2.0
+httpx>=0.27,<1.0
+
+# Creative media analysis & reporting (verified installed in .venv)
+Pillow>=10.3,<14.0
+opencv-python>=4.9,<6.0
+matplotlib>=3.8,<4.0
+
+# Testing (verified installed in .venv)
+pytest>=8.0,<10.0
+
+# Hybrid LLM provider SDKs (optional at runtime; lazy-imported when enabled; NOT installed by default in .venv)
+google-genai>=1.0,<2.0
+openai>=1.30,<2.0
+ollama>=0.3,<1.0
+
+# Optional API server (uncomment only if needed and permitted by official rules)
+# fastapi>=0.111,<1.0
+# uvicorn>=0.30,<1.0
