@@ -47,14 +47,19 @@ class BackendSettings:
 
 def get_backend_settings() -> BackendSettings:
     load_dotenv(dotenv_path=PROJECT_ROOT / ".env", override=False)
-    data_dir = PROJECT_ROOT / "data"
+    is_vercel = os.getenv("VERCEL") == "1"
+    data_dir = Path("/tmp/superweb_data") if is_vercel else (PROJECT_ROOT / "data")
     db_raw = os.getenv("SUPERWEB_DB_PATH", str(data_dir / "superweb.sqlite")).strip()
     db_path = Path(db_raw)
     if not db_path.is_absolute():
-        db_path = (PROJECT_ROOT / db_path).resolve()
+        db_path = (data_dir / db_path.name) if is_vercel else (PROJECT_ROOT / db_path).resolve()
 
-    uploads_dir = (PROJECT_ROOT / os.getenv("SUPERWEB_UPLOADS_DIR", "data/uploads")).resolve()
-    charts_dir = (PROJECT_ROOT / os.getenv("SUPERWEB_CHARTS_DIR", "data/charts")).resolve()
+    uploads_dir = Path(os.getenv("SUPERWEB_UPLOADS_DIR", str(data_dir / "uploads")))
+    if not uploads_dir.is_absolute():
+        uploads_dir = (data_dir / "uploads") if is_vercel else (PROJECT_ROOT / uploads_dir).resolve()
+    charts_dir = Path(os.getenv("SUPERWEB_CHARTS_DIR", str(data_dir / "charts")))
+    if not charts_dir.is_absolute():
+        charts_dir = (data_dir / "charts") if is_vercel else (PROJECT_ROOT / charts_dir).resolve()
 
     secret_key = os.getenv("SUPERWEB_SECRET_KEY", "").strip()
     if not secret_key:

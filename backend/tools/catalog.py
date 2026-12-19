@@ -30,7 +30,7 @@ def discover_tools(settings: BackendSettings, db: Database) -> list[dict[str, An
     ) if dataset_dir.is_dir() else False
 
     pytest_available = importlib.util.find_spec("pytest") is not None
-    workspace_root = settings.project_root / "data" / "agent_workspace"
+    workspace_root = settings.uploads_dir.parent / "agent_workspace"
     existing_projects = (
         sorted(p.name for p in workspace_root.iterdir() if p.is_dir())
         if workspace_root.is_dir()

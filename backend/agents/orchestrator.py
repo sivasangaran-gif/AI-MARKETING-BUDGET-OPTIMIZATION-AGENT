@@ -172,7 +172,8 @@ class MainOrchestrator:
         self.memory = memory
         self.apis = api_registry
         self.control = control
-        self.workspace = SandboxedWorkspace(settings.project_root / "data" / "agent_workspace")
+        ws_root = settings.uploads_dir.parent / "agent_workspace"
+        self.workspace = SandboxedWorkspace(ws_root)
         self.coding_agent = AutonomousCodingAgent(self.workspace, self.llm)
         self.db_agent = DatabaseAgent(self.db, self.memory)
 
